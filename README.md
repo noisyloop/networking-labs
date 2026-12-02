@@ -31,10 +31,13 @@ NAT/DHCP/DNS/NTP/SNMP/Syslog/QoS, ACLs, port security, AAA, VPNs, L2 hardening,
 SDN, REST APIs, Ansible/Terraform, NETCONF/RESTCONF/YANG, and the v1.1 AI/ML
 additions.
 
-### `[LABS]` — 18 Guided Labs (3 per domain)
+### `[LABS]` — 30 Guided Labs (5 per domain)
 Each lab includes an ASCII network diagram, objective, plain-language
 explanation, full Cisco IOS configuration steps, verification commands with
 expected output, and a "common mistakes" section. Mark labs complete to earn XP.
+Several labs include runnable Python examples (`ipaddress` subnet/VLSM
+calculator, a socket-based syslog collector, RESTCONF CRUD with `requests`,
+and a Netmiko backup + bulk-change script).
 
 ### `[EXAM]` — 100-Question Practice Exam
 - 120-minute countdown timer with auto-submit.
@@ -74,7 +77,7 @@ src/
   levels.js            # XP level table + levelFor()
   data/
     domains.js         # STUDY content (six domains)
-    labs.js            # 18 guided labs
+    labs.js            # 30 guided labs
     questions.js       # 100-question exam bank
   components/
     Panel.jsx, TermBar.jsx, SectionHeader.jsx, Block.jsx   # shared UI
